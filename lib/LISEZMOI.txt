@@ -1,0 +1,1 @@
+Placez ici mysql-connector-j.jar (téléchargement : site officiel MySQL).
